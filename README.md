@@ -94,8 +94,9 @@ Orbit-Supply-Demand-Forecasting/
 │
 ├── data/
 │   ├── raw/
-│   │   └── README.md          # Dataset download and input-file instructions
-│   └── processed/             # Generated locally; not committed
+│   │   └── README.md         
+│   └── processed/  
+|       └── README.md           
 │
 ├── notebooks/
 │   ├── 01_Data_Audit_EDA_Preparation.ipynb
@@ -103,13 +104,10 @@ Orbit-Supply-Demand-Forecasting/
 │   ├── 03_Advanced_Modeling_and_Comparison.ipynb
 │   └── 04_Final_Model_and_Test_Evaluation.ipynb
 │
-├── results/
-│   ├── evaluation/
-│   ├── four_month_baseline_summary/
-│   └── One_Year_Validation/
-│
-└── reports/
-    └── Orbit_Supply_Demand_Forecasting_Report_Final.pdf
+└── results/
+    ├── evaluation/
+    ├── four_month_baseline_summary/
+    └── One_Year_Validation/
 ```
 
 Some generated folders and files may be absent from a fresh clone because large intermediate datasets, prediction files, and model binaries are excluded. They are created by the notebooks when the pipeline is run.
@@ -503,16 +501,15 @@ The notebooks are computationally intensive. The feature-generation and final-tr
 - The reported test set was evaluated after correcting the SNAP feature logic. Earlier results from the static-SNAP implementation are not the final reported results.
 - The model and results are for this project workflow and should not be interpreted as an official Kaggle leaderboard submission or competition rank.
 
-## References
-
-1. Kaggle. *M5 Forecasting – Accuracy*. University of Nicosia / Walmart forecasting competition dataset. [Competition data page](https://www.kaggle.com/competitions/m5-forecasting-accuracy/data).
-2. LightGBM documentation. [https://lightgbm.readthedocs.io/](https://lightgbm.readthedocs.io/).
-3. XGBoost documentation. [https://xgboost.readthedocs.io/](https://xgboost.readthedocs.io/).
-4. pandas documentation. [https://pandas.pydata.org/docs/](https://pandas.pydata.org/docs/).
-5. PyArrow documentation. [https://arrow.apache.org/docs/python/](https://arrow.apache.org/docs/python/).
-
 ---
 
 **Project:** ORBIT — Retail Supply-Demand Forecasting  
 **Task:** Daily unit-sales forecasting at item–store level  
 **Primary modelling approach:** Global gradient-boosted tree forecasting with recursive 28-day evaluation
+
+## Author
+
+**Pankaj Prajapati**
+
+- GitHub: [prajapati-pankaj-31](https://github.com/prajapati-pankaj-31)
+- Institute: ABV-IIITM Gwalior
