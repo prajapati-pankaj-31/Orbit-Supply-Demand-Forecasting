@@ -1,0 +1,14 @@
+{
+  "model": "Final XGBoost",
+  "test_start": "2015-01-05",
+  "test_end": "2016-04-24",
+  "observations": 14513240,
+  "forecast_folds": 17,
+  "MAE": 1.0802258294998088,
+  "RMSE": 2.6478102177525025,
+  "WAPE_pct": 85.1827357987032,
+  "Bias_pct": 14.156324129145606,
+  "actual_total": 18404641.0,
+  "predicted_total": 21010061.634765625,
+  "raw_negative_predictions": 207076
+}

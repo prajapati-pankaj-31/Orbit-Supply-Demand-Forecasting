@@ -1,0 +1,15 @@
+{
+  "model": "Final XGBoost \u2014 Dynamic SNAP Corrected",
+  "test_start": "2015-01-05",
+  "test_end": "2016-04-24",
+  "observations": 14513240,
+  "forecast_folds": 17,
+  "MAE": 1.004117829560039,
+  "RMSE": 2.3792951397820676,
+  "WAPE_pct": 79.18113180628701,
+  "Bias_pct": -1.5135421761622516,
+  "actual_total": 18404641.0,
+  "predicted_total": 18126078.99609375,
+  "raw_negative_predictions": 296658,
+  "snap_feature": "Dynamic daily calendar values"
+}

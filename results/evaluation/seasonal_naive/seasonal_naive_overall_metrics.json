@@ -1,0 +1,13 @@
+{
+  "observations": 14513240,
+  "actual_total": 18404641.0,
+  "predicted_total": 18108488.0,
+  "MAE": 1.1775631767958086,
+  "RMSE": 2.9126218930277648,
+  "WAPE_pct": 92.85841000647609,
+  "Bias_pct": -1.6091213080439875,
+  "model": "Seasonal Naive (lag 7)",
+  "forecast_folds": 17,
+  "test_start": "2015-01-05",
+  "test_end": "2016-04-24"
+}

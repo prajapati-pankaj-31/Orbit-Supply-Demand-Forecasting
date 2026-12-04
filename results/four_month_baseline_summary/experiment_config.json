@@ -1,0 +1,18 @@
+{
+    "experiment": "Four-Month Preliminary Model Comparison",
+    "training_start": "2011-01-29",
+    "training_end": "2014-09-14",
+    "validation_start": "2014-09-15",
+    "validation_end": "2015-01-04",
+    "validation_days": 112,
+    "validation_folds": 4,
+    "forecast_horizon": 28,
+    "models": [
+        "Seasonal-naive",
+        "LightGBM L2",
+        "LightGBM L1"
+    ],
+    "final_test_start": "2015-01-05",
+    "final_test_end": "2016-04-24",
+    "final_test_used": false
+}
