@@ -1,0 +1,24 @@
+# Raw and processed datasets
+data/raw/*
+data/processed/*
+
+# Preserve README files
+!data/raw/README.md
+!data/processed/README.md
+
+# Large data files
+*.parquet
+*.feather
+
+# Trained model files
+*.model
+*.ubj
+*.bst
+
+# Python cache
+__pycache__/
+.ipynb_checkpoints/
+
+# Credentials
+.env
+.env.*
